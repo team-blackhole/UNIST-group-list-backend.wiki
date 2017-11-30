@@ -9,7 +9,8 @@ updated_at = models.DateTimeField(auto_now=True)      # 변경 TimeStamp
 ```python
 id
 password
-email                                   # UNIST 인증용 이메일
+username                                   # UNIST 인증용 이메일
+permissions                            # ForeignKey
 is_admin
 is_active                               # 유저 활성화 상태
 ClubController                          # ManyToMany
@@ -25,10 +26,13 @@ permission
 
 ### class Club()
 ```python
-club_name
-introduce
-background_image
+id
+name
+introduce_one_line                      # 소모임 한 줄 소개
+introduce_all                           # 소모임 소개
 thumbnail_image
+is_show                                 # 페이지 노출 여부
+manager                                 # ManyToMany
 posting                                 # ManyToMany
 tag                                     # ManyToMany
 ```
@@ -46,14 +50,14 @@ is_public
 
 ### class Notice()
 ```python
-title
-contents
-event_date
-is_active
-is_public
+title                          # 제목
+contents                       # 내용
+is_active                      # 공개 여부
+is_public                      # Only for Club managers
 ```
 
 ### class Tag() 
 ```python
-tag_name
+tag_name                       # 태그그
+club                           # ManyToMany
 ```
