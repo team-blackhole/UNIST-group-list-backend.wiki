@@ -8,10 +8,11 @@
 
 ## User information
 ```
-POST   /api/user/                         회원가입
+POST   /api/user                          회원가입
 GET    /api/user/{user-id}                유저 정보
 POST   /api/user/{user-id}                유저 정보 수정
 DELETE /api/user/{user-id}                회원 탈퇴
+GET    /api/users                         회원 목록
 ```
 ## Auth
 ```
@@ -22,24 +23,24 @@ POST   /api/user/new-password             새 비밀번호 발급
 ```
 GET    /api/club/list            [v]모든 동아리 목록 
 GET    /api/club/{post-id}       [ ]특정 동아리 정보 가져오기
-POST   /api/club/                [ ]동아리 생성
+POST   /api/club                 [ ]동아리 생성
 PUT    /api/club/{post-id}       [ ]동아리 정보 수정
 DELETE /api/club/{post-id}       [ ]동아리 삭제
 ```
 
 # Post
 ```
-GET    /api/post/                모든 포스트 읽기 (최근 10개만)
+GET    /api/post                 모든 포스트 읽기 (최근 10개만)
 GET    /api/post/{post-id}       특정 포스트 읽기
-POST   /api/post/                포스트 생성
+POST   /api/post                 포스트 생성
 PUT    /api/post/{post-id}       포스트 수정
 DELETE /api/post/{post-id}       포스트 삭제
 ```
 # Notice
 ```
-GET    /api/notice/                  [v]모든 공지사항 읽기 (최근 10개만)
+GET    /api/notice                   [v]모든 공지사항 읽기 (최근 10개만)
 GET    /api/notice/{notice-id}       [v]특정 공지사항 읽기
-POST   /api/notice/                  [ ]공지사항 생성
+POST   /api/notice                   [ ]공지사항 생성
 PUT    /api/notice/{notice-id}       [ ]공지사항 수정
 DELETE /api/notice/{notice-id}       [ ]공지사항 삭제
 ```
