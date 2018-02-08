@@ -20,7 +20,7 @@ POST   /api/user/new-password             새 비밀번호 발급
 ```
 # Club
 ```
-GET    /api/club/list            모든 동아리 목록
+GET    /api/club/list            :white_check_mark:모든 동아리 목록 
 GET    /api/club/{post-id}       특정 동아리 정보 가져오기
 POST   /api/club/                동아리 생성
 PUT    /api/club/{post-id}       동아리 정보 수정
@@ -37,7 +37,7 @@ DELETE /api/post/{post-id}       포스트 삭제
 ```
 # Notice
 ```
-GET    /api/notice/                  모든 공지사항 읽기 (최근 10개만)
+GET    /api/notice/                  :white_check_mark:모든 공지사항 읽기 (최근 10개만)
 GET    /api/notice/{notice-id}       특정 공지사항 읽기
 POST   /api/notice/                  공지사항 생성
 PUT    /api/notice/{notice-id}       공지사항 수정
