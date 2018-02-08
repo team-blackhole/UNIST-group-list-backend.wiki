@@ -20,11 +20,11 @@ POST   /api/user/new-password             새 비밀번호 발급
 ```
 # Club
 ```
-GET    /api/post/                모든 동아리 목록
-GET    /api/post/{post-id}       특정 동아리 정보 가져오기
-POST   /api/post/                동아리 생성
-PUT    /api/post/{post-id}       동아리 정보 수정
-DELETE /api/post/{post-id}       동아리 삭제
+GET    /api/club/list            모든 동아리 목록
+GET    /api/club/{post-id}       특정 동아리 정보 가져오기
+POST   /api/club/                동아리 생성
+PUT    /api/club/{post-id}       동아리 정보 수정
+DELETE /api/club/{post-id}       동아리 삭제
 ```
 
 # Post
