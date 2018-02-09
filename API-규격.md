@@ -40,7 +40,7 @@ DELETE /api/post/{post-id}       포스트 삭제
 ```
 GET    /api/notice                   [v]모든 공지사항 읽기 (최근 10개만)
 GET    /api/notice/{notice-id}       [v]특정 공지사항 읽기
-POST   /api/notice                   [ ]공지사항 생성
+POST   /api/notice                   [v]공지사항 생성
 PUT    /api/notice/{notice-id}       [ ]공지사항 수정
 DELETE /api/notice/{notice-id}       [ ]공지사항 삭제
 ```
