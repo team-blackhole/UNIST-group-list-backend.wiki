@@ -46,5 +46,4 @@ DELETE /api/notice/{notice-id}       [ ]공지사항 삭제
 GET    /api/notice/list              [ ]크기와 페이지에 따른 공지사항 목록 읽기
 ```
 # Admin
-우선 Flask에 어드민 모듈이 있는지 확인해보고, 있으면 그걸 이용합시다.
-굳이 미리 만들 필요는 없는듯
+`/admin`
