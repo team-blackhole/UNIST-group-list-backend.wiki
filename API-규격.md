@@ -38,11 +38,12 @@ DELETE /api/post/{post-id}       포스트 삭제
 ```
 # Notice
 ```
-GET    /api/notice                   [v]모든 공지사항 읽기 (최근 10개만)
+GET    /api/notice                   [v]최근 10개 공지사항 읽기
 GET    /api/notice/{notice-id}       [v]특정 공지사항 읽기
 POST   /api/notice                   [v]공지사항 생성
 PUT    /api/notice/{notice-id}       [ ]공지사항 수정
 DELETE /api/notice/{notice-id}       [ ]공지사항 삭제
+GET    /api/notice/list              [ ]크기와 페이지에 따른 공지사항 목록 읽기
 ```
 # Admin
 우선 Flask에 어드민 모듈이 있는지 확인해보고, 있으면 그걸 이용합시다.
