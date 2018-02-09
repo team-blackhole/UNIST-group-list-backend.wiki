@@ -8,7 +8,7 @@
 
 ## User information
 ```
-POST   /api/user                          회원가입
+POST   /api/user                          [v]회원가입
 GET    /api/user/{user-id}                유저 정보
 POST   /api/user/{user-id}                유저 정보 수정
 DELETE /api/user/{user-id}                회원 탈퇴
@@ -16,8 +16,8 @@ GET    /api/users                         회원 목록
 ```
 ## Auth
 ```
-POST   /api/auth                          로그인 토큰 발급
-POST   /api/user/new-password             새 비밀번호 발급
+POST   /api/auth/login                    [v]로그인 토큰 발급
+POST   /api/user/new-password             [ ]새 비밀번호 발급
 ```
 # Club
 ```
