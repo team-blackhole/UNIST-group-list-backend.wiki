@@ -52,8 +52,8 @@ is_public
 ```python
 title                          # 제목
 contents                       # 내용
-is_active                      # 공개 여부
-is_public                      # Only for Club managers
+is_shown                       # 공개 여부
+is_public                      # If false, it's only for members
 ```
 
 ### class Tag() 
